@@ -5,6 +5,7 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 import matplotlib.pyplot as plt
+import plotly.express as px
 
 try:
     from fredapi import Fred
@@ -165,12 +166,17 @@ def load_expected_growth(use_fake, start, end):
 # -----------------------------------------------------------
 
 def plot_timeseries(df, title, ylabel=""):
-    fig, ax = plt.subplots()
-    df.plot(ax=ax)
-    ax.set_title(title)
-    ax.set_ylabel(ylabel)
-    ax.grid(True, linestyle="--", alpha=0.3)
-    st.pyplot(fig)
+    fig = px.line(
+        df,
+        title=title,
+        labels={"value": ylabel, "index": "Date", "variable": ""},
+    )
+    fig.update_layout(
+        hovermode="x unified",
+        template="plotly_white",
+        legend_title_text=""
+    )
+    st.plotly_chart(fig, use_container_width=True)
 
 
 def kpi_row_from_df(df, labels=None, suffix=""):
