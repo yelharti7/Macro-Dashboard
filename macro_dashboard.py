@@ -16,7 +16,7 @@ except ImportError:
 # CONFIG
 # -----------------------------------------------------------
 
-USE_FAKE_DATA_DEFAULT = True  # you can override from sidebar
+USE_FAKE_DATA_DEFAULT = False  # you can override from sidebar
 
 # some default FRED series IDs (US)
 FRED_SERIES = {
