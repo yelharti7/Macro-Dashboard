@@ -1,0 +1,131 @@
+
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+*.egg
+
+# ==========================================
+# Virtual environments
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ==========================================
+# Environment variables and API secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+
+secrets.toml
+.streamlit/secrets.toml
+credentials.json
+service_account.json
+*.pem
+*.key
+
+# ==========================================
+# Streamlit
+# ==========================================
+.streamlit/cache/
+
+# ==========================================
+# Data and databases
+# ==========================================
+data/raw/
+data/processed/
+data/cache/
+data/exports/
+
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+
+# ==========================================
+# Cache and temporary files
+# ==========================================
+.cache/
+cache/
+tmp/
+temp/
+*.tmp
+*.bak
+
+# ==========================================
+# Logs
+# ==========================================
+logs/
+*.log
+
+# ==========================================
+# Testing and code quality
+# ==========================================
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# ==========================================
+# Jupyter notebooks
+# ==========================================
+.ipynb_checkpoints/
+
+# ==========================================
+# Machine learning and quantitative models
+# ==========================================
+models/checkpoints/
+models/artifacts/
+*.pkl
+*.joblib
+*.onnx
+*.pt
+*.pth
+
+# ==========================================
+# Docker and database volumes
+# ==========================================
+docker-compose.override.yml
+volumes/
+postgres_data/
+redis_data/
+
+# ==========================================
+# IDE and editors
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================================
+# Operating systems
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Generated reports and exports
+# ==========================================
+reports/generated/
+exports/
+outputs/

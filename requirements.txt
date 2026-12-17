@@ -1,7 +1,11 @@
-streamlit
-pandas
-numpy
-matplotlib
-fredapi
-yfinance
-plotly
+
+# Dashboard and visualization
+streamlit>=1.40,<2.0
+plotly>=5.24,<7.0
+
+# Data processing and numerical analysis
+pandas>=2.2,<4.0
+numpy>=1.26,<3.0
+
+# Economic data sources
+fredapi>=0.5.2,<1.0
